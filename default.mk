@@ -60,6 +60,7 @@ EMACS_ORG   ?= $(EMACS) $(EMACS_Q_ARG) --batch $(EMACS_ARGS) $(ORG_LOAD_PATH)
 
 INSTALL_INFO     ?= $(shell command -v ginstall-info || printf install-info)
 MAKEINFO         ?= makeinfo
+TEXI2PDF         ?= texi2pdf
 MANUAL_HTML_ARGS ?= --css-ref https://magit.vc/assets/page.css
 
 GITSTATS      ?= gitstats
