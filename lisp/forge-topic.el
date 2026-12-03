@@ -26,7 +26,7 @@
 ;; of the supported topic types (discussions, issues and pull-requests).
 
 ;; Methods and functions such as `forge-read-TYPE' tend to be defined in
-;; "forge-TYPE.el" instead.  Support for listing topics is implmented in
+;; "forge-TYPE.el" instead.  Support for listing topics is implemented in
 ;; "forge-topics.el".
 
 ;;; Code:

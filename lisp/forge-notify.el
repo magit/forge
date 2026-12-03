@@ -26,10 +26,10 @@
 
 ;; Only Github is supported.  Note however that Github's notification
 ;; API is abysmal.  It is, to mention just one defect, not possibly to
-;; reliably determine whether a topic has unread changes.  In the absense
+;; reliably determine whether a topic has unread changes.  In the absence
 ;; of a adequate API, we are forced to fall back to faulty heuristics.
 
-;; Dealing with Github notifications was so painful, I refuse to go throuh
+;; Dealing with Github notifications was so painful, I refuse to go through
 ;; that process again for Gitlab.  I have not studied their respective API
 ;; in detail, but it also looks highly inadequate.
 

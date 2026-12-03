@@ -23,7 +23,7 @@
 ;;; Commentary:
 
 ;; Pull-request methods and other pull-request-specific functions are
-;; defined here.  Funtionality shared with other topic types is defined
+;; defined here.  Functionality shared with other topic types is defined
 ;; in "forge-topic.el", "forge-topics.el" and elsewhere.
 
 ;;; Code:
