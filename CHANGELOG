@@ -41,6 +41,11 @@
 - After creating a new topic on Gitlab, immediately fetching it
   failed.  #879
 
+- After editing a topic field, pull just that topic.  285bd18e
+
+- After creating a discussion on Github, do not mark it as unread.
+  This is complicated because the API is abysmal.  5dc86aa8
+
 * v0.6.9    2026-09-01
 
 - ~forge-visit-topic-from-url~ learned to first fetch the requested
