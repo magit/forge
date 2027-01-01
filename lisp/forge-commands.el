@@ -1370,7 +1370,7 @@ upstream remote."
       (if-let ((moved (forge--scope :moved)))
           (format
            (propertize "Repository renamed\nfrom %s\n  to %s\nUpdate %s and %s"
-                      'face 'transient-heading)
+                       'face 'transient-heading)
            (propertize moved               'face 'magit-diff-removed)
            (propertize (forge--scope 'url) 'face 'magit-diff-added)
            (propertize (format "remote.%s.url" (oref (forge--scope 'repo) remote))

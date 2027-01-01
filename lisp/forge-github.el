@@ -242,7 +242,7 @@
                                     host owner name)
   (pcase-let ((`(,_ ,apihost ,hostid ,_) (forge--get-forge-host host t)))
     (let-alist (ghub-query
-                (forge--prepare-repo-query '((owner login) name id))
+                 (forge--prepare-repo-query '((owner login) name id))
                  `((owner . ,owner)
                    (name  . ,name))
                  :host apihost
