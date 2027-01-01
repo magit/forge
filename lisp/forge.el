@@ -10,7 +10,7 @@
 ;; Package-Version: 0.6.9
 ;; Package-Requires: (
 ;;     (emacs        "29.1")
-;;     (compat       "31.0")
+;;     (compat       "31.1")
 ;;     (closql        "2.4")
 ;;     (cond-let      "1.1")
 ;;     (emacsql       "4.4")
