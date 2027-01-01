@@ -1,24 +1,24 @@
 ;;; forge.el --- Access Git forges from Magit  -*- lexical-binding:t -*-
 
-;; Copyright (C) 2018-2026 Jonas Bernoulli
+;; Copyright (C) 2018-2027 Jonas Bernoulli
 
 ;; Author: Jonas Bernoulli <emacs.forge@jonas.bernoulli.dev>
 ;; Maintainer: Jonas Bernoulli <emacs.forge@jonas.bernoulli.dev>
 ;; Homepage: https://github.com/magit/forge
 ;; Keywords: git tools vc
 
-;; Package-Version: 0.6.9
+;; Package-Version: 0.7.0
 ;; Package-Requires: (
 ;;     (emacs        "29.1")
 ;;     (compat       "31.1")
-;;     (closql        "2.4")
+;;     (closql        "2.5")
 ;;     (cond-let      "1.1")
 ;;     (emacsql       "4.4")
-;;     (ghub          "5.3")
+;;     (ghub          "5.4")
 ;;     (llama         "1.0")
-;;     (magit         "4.7")
+;;     (magit         "4.8")
 ;;     (markdown-mode "2.8")
-;;     (transient     "0.13")
+;;     (transient     "0.14")
 ;;     (yaml          "1.2"))
 
 ;; SPDX-License-Identifier: GPL-3.0-or-later

@@ -1,6 +1,6 @@
 ;;; forge-gogs.el --- Gogs support  -*- lexical-binding:t -*-
 
-;; Copyright (C) 2018-2026 Jonas Bernoulli
+;; Copyright (C) 2018-2027 Jonas Bernoulli
 
 ;; Author: Jonas Bernoulli <emacs.forge@jonas.bernoulli.dev>
 ;; Maintainer: Jonas Bernoulli <emacs.forge@jonas.bernoulli.dev>

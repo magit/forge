@@ -1,5 +1,5 @@
 # -*- mode: org -*-
-* v0.7.0    UNRELEASED
+* v0.7.0    2027-01-01
 
 - When the user changed the value of Git variable ~forge.remote~, the
   old value continued to be used in existing Magit buffers.  eba76a5a
